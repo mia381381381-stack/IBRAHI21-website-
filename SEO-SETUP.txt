@@ -1,0 +1,7 @@
+IBRAHI 21 SEO FILES
+
+Included: title and meta description, relevant keywords, canonical URL, search engine indexing directives, Open Graph and Twitter metadata, Organization structured data, robots.txt and sitemap.xml.
+
+IMPORTANT: These files prepare the website for search engines; they do not guarantee a Google ranking or instant indexing. After publishing the website on https://ibrahi21.com/, add the domain in Google Search Console, verify ownership using the DNS TXT record Google provides, submit https://ibrahi21.com/sitemap.xml, then inspect https://ibrahi21.com/ and request indexing.
+
+Keep index.html, assets/ (including the animated GIF), robots.txt and sitemap.xml in the website root. Do not upload private company documents or certificates to the public website repository.
